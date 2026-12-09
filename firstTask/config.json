@@ -1,0 +1,59 @@
+{
+  "center": {
+    "jid": "center@localhost",
+    "password": "password"
+  },
+  "agents": [
+    {
+      "name": "agent1",
+      "jid": "agent1@localhost",
+      "password": "password",
+      "value": 10,
+      "is_leader": true
+    },
+    {
+      "name": "agent2",
+      "jid": "agent2@localhost",
+      "password": "password",
+      "value": 20,
+      "is_leader": false
+    },
+    {
+      "name": "agent3",
+      "jid": "agent3@localhost",
+      "password": "password",
+      "value": 30,
+      "is_leader": false
+    },
+    {
+      "name": "agent4",
+      "jid": "agent4@localhost",
+      "password": "password",
+      "value": 15,
+      "is_leader": false
+    },
+    {
+      "name": "agent5",
+      "jid": "agent5@localhost",
+      "password": "password",
+      "value": 25,
+      "is_leader": false
+    },
+    {
+      "name": "agent6",
+      "jid": "agent6@localhost",
+      "password": "password",
+      "value": 20,
+      "is_leader": false
+    }
+  ],
+  "edges": [
+    ["agent1", "agent2"],
+    ["agent1", "agent3"],
+    ["agent2", "agent3"],
+    ["agent2", "agent4"],
+    ["agent3", "agent5"],
+    ["agent4", "agent5"],
+    ["agent5", "agent6"]
+  ]
+}
