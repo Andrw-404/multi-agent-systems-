@@ -23,7 +23,7 @@ class CenterBehaviour(CyclicBehaviour):
         if msg is not None:
             data = json.loads(msg.body)
             if data["type"] == "FINAL":
-                sender = str(msg.sender).split("/")[0]
+                sender = str(msg.sender)
                 stats["average"] = data["average"]
                 print(f"[CENTER] Получен итоговый ответ от {sender}: среднее = {data['average']}")
                 stats["done"] = True
@@ -87,7 +87,7 @@ class WaveBehaviour(CyclicBehaviour):
         if msg is None:
             return
 
-        sender_jid = str(msg.sender).split("/")[0]
+        sender_jid = str(msg.sender)
         sender_name = sender_jid.split("@")[0]
         data = json.loads(msg.body)
         msg_type = data["type"]
