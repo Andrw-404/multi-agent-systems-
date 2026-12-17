@@ -1,0 +1,27 @@
+{
+    "agents": [
+        {"name": "agent1", "jid": "agent1@localhost", "password": "local1", "value": 10},
+        {"name": "agent2", "jid": "agent2@localhost", "password": "local2", "value": 20},
+        {"name": "agent3", "jid": "agent3@localhost", "password": "local3", "value": 30},
+        {"name": "agent4", "jid": "agent4@localhost", "password": "local4", "value": 15},
+        {"name": "agent5", "jid": "agent5@localhost", "password": "local5", "value": 25},
+        {"name": "agent6", "jid": "agent6@localhost", "password": "local6", "value": 20}
+    ],
+    "edges": [
+        ["agent1", "agent2"],
+        ["agent2", "agent3"],
+        ["agent3", "agent5"],
+        ["agent4", "agent5"],
+        ["agent5", "agent6"]
+    ],
+    "blinking_edges": [
+        ["agent1", "agent3"],
+        ["agent2", "agent4"]
+    ],
+    "switch_probability": 0.3,
+    "noise": 1.0,
+    "max_delay": 2,
+    "alpha": 0.06,
+    "epsilon": 0.3,
+    "max_iterations": 300
+}
